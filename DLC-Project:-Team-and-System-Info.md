@@ -1,4 +1,5 @@
 We are making our 'Discovery Learning Apprenticeship Program' using Django and python. We are using SQLite provided by Django as the Database. We have used Amazon Webservices to host our site online and used the 'screen' functionality of Linux to make sure the python server is still running after we logout from our AWS machine. 
+
 In Trello, we have added the deadlines for the user stories based on the sprint. As we don't know the requirements of the upcoming sprint, all user stories don't have a deadline. To prioritize each story, we have used color coding where Red: P1, Yellow: P2 and Green: P3.
 
 As a team, we are new to Django, and hence we always work together, helping each other implement the functionalities. At the start of the sprint, we set our goals as what all has to be done for the sprint and each member picks up a part of the tasks and proceeds to implement it. In every subsequent meetup, every team member tells what he/she has achieved and what are the issues he/she is facing. We discuss the other approaches and try to resolve the issues. And then start-up with the next task.
