@@ -18,6 +18,7 @@
 3. Faculty should be able to add a new project. (13 points)
 4. Faculty should be able to view his added projects. (8 points)
 <hr/>
+
 * Actual Velocity, number of story points we completed in this iteration: 38
 * Number of iteration = (179-38)/38 = 3.7 ~ 4(approx)
 
