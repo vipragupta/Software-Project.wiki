@@ -1,6 +1,6 @@
 * Let's assume we will having a velocity of 30.
 * Total points: 189
-* Iterations = 189/30 = 6.3 ~ 6 (approx)
+* Iterations = 189/30 = 6.3 ~ 7 (approx)
 
 ###Iteration 1
 Tasks Finished
@@ -23,7 +23,7 @@ Tasks Finished
 <hr/>
 
 * Actual Velocity, number of story points we completed in this iteration: 45
-* Number of iteration = (189-45)/45 = 3.2 ~ 3(approx)
+* Number of iteration = (189-45)/45 = 3.2 ~ 4 (approx)
 
 ###Iteration 3
 
