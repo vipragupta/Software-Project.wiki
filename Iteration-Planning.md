@@ -2,6 +2,8 @@
 * Total points: 186
 * Iterations = 186/30 = 6.2 ~ 7 (approx)
 
+[BurnDown Chart Link](https://github.com/vipragupta/Software-Project/tree/master/burndown_charts)
+
 ###Iteration 1
 Tasks Finished
 
