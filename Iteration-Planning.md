@@ -3,9 +3,11 @@
 * Iterations = 179/30 = 4.7 ~ 5 (approx)
 
 ###Iteration 1
-
-
-
+Tasks Finished:
+1. Creating test page and configuring Django and python.
+2. Hosting the test page on AWS.
+3. Created home page. (Hours: 10)
+4. Created login page. (Hours: 5)
 
 ###Iteration 2
 
@@ -22,7 +24,7 @@
 * Actual Velocity, number of story points we completed in this iteration: 38
 * Number of iteration = (179-38)/38 = 3.7 ~ 4(approx)
 
-
+###Iteration 3
 
 
 
