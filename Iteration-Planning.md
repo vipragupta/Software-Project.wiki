@@ -2,12 +2,12 @@
 * Total points: 179
 * Iterations = 179/30 = 4.7 ~ 5 (approx)
 
-####Iteration 1
+###Iteration 1
 
 
 
 
-####Iteration 2
+###Iteration 2
 
 * Initial velocity: 30 (not considering iteration 1)
 * Initial number of iterations: 5 
