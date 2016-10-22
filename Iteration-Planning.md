@@ -4,6 +4,7 @@
 
 ###Iteration 1
 Tasks Finished
+
 1. Creating test page and configuring Django and python.
 2. Hosting the test page on AWS.
 3. Created home page. (Hours: 10)
