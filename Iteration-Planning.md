@@ -3,7 +3,7 @@
 * Iterations = 179/30 = 4.7 ~ 5 (approx)
 
 ###Iteration 1
-Tasks Finished:
+Tasks Finished
 1. Creating test page and configuring Django and python.
 2. Hosting the test page on AWS.
 3. Created home page. (Hours: 10)
