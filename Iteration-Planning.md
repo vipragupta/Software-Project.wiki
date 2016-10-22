@@ -16,7 +16,7 @@ Tasks Finished
 * Initial number of iterations: 7 
 
 #####Planning:
-1. We plan to complete the login pages with authentication for faculty and student. (Total 16 points)  
+1. We plan to complete the login pages with authentication for admin, faculty, and student. (Total 16 points)  
 2. We plan to come complete the faculty page.  
 .. Faculty should be able to add a new project. (13 points)  
 .. Faculty should be able to view his added projects. (8 points)  
