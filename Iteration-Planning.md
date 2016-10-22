@@ -13,7 +13,7 @@ Tasks Finished
 ###Iteration 2
 
 * Initial velocity: 30 (not considering iteration 1)
-* Initial number of iterations: 5 
+* Initial number of iterations: 7 
 
 #####Planning:
 1. We plan to complete the login pages with authentication for faculty and student. (Total 16 points)  
