@@ -16,10 +16,10 @@ Tasks Finished
 * Initial number of iterations: 5 
 
 #####Planning:
-1. We plan to complete the login pages with authentication for faculty and student. (Total 10 points)
-2. We plan to come complete the faculty page.
-..1. Faculty should be able to add a new project. (13 points)
-..2. Faculty should be able to view his added projects. (8 points)
+1. We plan to complete the login pages with authentication for faculty and student. (Total 10 points)  
+2. We plan to come complete the faculty page.  
+..1. Faculty should be able to add a new project. (13 points)  
+..2. Faculty should be able to view his added projects. (8 points)  
 <hr/>
 
 * Actual Velocity, number of story points we completed in this iteration: 38
