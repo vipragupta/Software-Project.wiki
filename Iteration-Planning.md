@@ -1,6 +1,6 @@
-Let's assume we will having a velocity of 30.
-Total points: 179
-Iterations = 179/30 = 4.7 ~ 5 (approx)
+* Let's assume we will having a velocity of 30.
+* Total points: 179
+* Iterations = 179/30 = 4.7 ~ 5 (approx)
 
 ####Iteration 1
 
