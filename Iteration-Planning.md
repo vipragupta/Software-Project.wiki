@@ -36,9 +36,9 @@ Tasks Finished
 ####Planing:
 1. We plan to complete the student project submission form. (Total 16 points)
 2. We plan to complete the project List page, along with the features of sorting the project list and filtering by a department.
-..Student should be able to browse through the list of projects. (Points 8)
-..Student should be able to sort projects. (5 Points)
-..Student should be able to filter projects by a department. (Points 8)
+.. Student should be able to browse through the list of projects. (Points 8)
+.. Student should be able to sort projects. (5 Points)
+.. Student should be able to filter projects by a department. (Points 8)
 <hr/>
 
 * Actual Velocity, number of story points we completed in this iteration: 42
