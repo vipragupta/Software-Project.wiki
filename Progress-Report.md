@@ -1,6 +1,4 @@
-##Progress Report
-
-###Iteration 1
+##Iteration 1
 
 ####What did you accomplish
 1. We created a sample page and configured Django and python in our local system.
@@ -18,15 +16,13 @@
  No bug fix.
 
 
-
-###Iteration 2
+##Iteration 2
 
 ####What did you accomplish
 1. Every user logging in should be authenticated as a valid user.
 2. Other than the home page, all pages should be accessible only if the user is authorized.
 3. Faculty project submission form is created and the data is stored in a database.
 4. Faculty should be able to see the list of his added projects.
-
 
 ####What new features does the prototype have.
 1. User authentication and authorization functionality were added.
@@ -35,9 +31,7 @@
 ####What bugs did you fix.
 1. Authentication was fixed.
 
-
-
-###Iteration 3
+##Iteration 3
 
 ####What did you accomplish
 1. Faculty form and project list is fully functional.
