@@ -48,3 +48,22 @@
 1. Direct URLs were still rendering the page without authenticating the user. This was fixed.
 2. Faculty project list page was not rendering all the project details. This was fixed.
 3. The database was cleaned to have separate tables for project and student's applied projects.
+
+##Iteration 4
+
+####What did you accomplish
+1. Faculty form is complete with list of requirements for a project.
+2. Student has 2 ways to view list of projects, by faculty and by department.
+3. Faculty can see the students that are matched for his project.
+
+####What new features does the prototype have.
+1. Projects can be viewed using different sorting and can be filtered on a department.
+2. Faculty can give multiple departments for apprentice to choose from.
+3. Faculty can give up to 3 requirements per project that will be displayed to a student.
+4. Students can select from the 3 requirements the ones he can fulfill per his project choice.
+5. Faculty can see list of students who have applied for his projects.
+
+####What bugs did you fix.
+1. Django was not able to resolve URLs with creation of dynamically updating URL. We fixed the way Django handles URLs.
+2. We can not match student's skills to project's requirements, as it will become text processing problem. So, we had to modify faculty and student forms.
+3. We added some fields missing from student's form which are needed to match selection criteria. 
