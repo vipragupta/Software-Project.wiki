@@ -1,6 +1,6 @@
 * Let's assume we will having a velocity of 30.
-* Total points: 199
-* Iterations = 199/30 = 6.63 ~ 7 (approx)
+* Total points: 207
+* Iterations = 207/30 = 6.9 ~ 7 (approx)
 
 [BurnDown Chart Link](https://github.com/vipragupta/Software-Project/tree/master/burndown_charts)
 
@@ -25,8 +25,8 @@ Tasks Finished
 <hr/>
 
 * Actual Velocity, number of story points we completed in this iteration: 45
-* Number of iteration = (199-45)/45 = 3.42 ~ 4 (approx)
-* Story points left = 154
+* Number of iteration = (207-45)/45 = 3.6 ~ 4 (approx)
+* Story points left = 162
 
 ###Iteration 3
 
@@ -42,8 +42,8 @@ Tasks Finished
 <hr/>
 
 * Actual Velocity, number of story points we completed in this iteration: 42
-* Number of iteration = (154-42)/42 = 2.67 ~ 3 (approx)
-* Story points left = 112
+* Number of iteration = (162-42)/42 = 2.87 ~ 3 (approx)
+* Story points left = 120
 
 ###Iteration 4
 
@@ -56,5 +56,5 @@ Tasks Finished
 <hr/>
 
 * Actual Velocity, number of story points we completed in this iteration: 42
-* Number of iteration = (112-21)/21 = 4.33333333 ~ 5 (approx)
+* Number of iteration = (120-29)/29 = 4.13 ~ 5 (approx)
 * Story points left = 91
