@@ -52,8 +52,7 @@ Tasks Finished
 
 ####Planing:
 1. Professor should be able to see best students that match my requirements. Points: 13. (Total 13 points)
-2. We plan to complete the project List page, along with the features of sorting the project list and filtering by a department.
-Student should be able to filter projects by a faculty. (Points 8)
+2. We plan to complete the page in which students can view the list of all the available projects. Along with the features of sorting the project list and filtering by a department, a student should be able to filter the projects according to faculty name as well. (Points 8)
 <hr/>
 
 * Actual Velocity, number of story points we completed in this iteration: 42
