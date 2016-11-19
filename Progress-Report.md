@@ -64,6 +64,7 @@
 5. Faculty can see list of students who have applied for his projects.
 
 ####What bugs did you fix.
-1. Django was not able to resolve URLs with creation of dynamically updating URL. We fixed the way Django handles URLs.
+1. Django was not able to resolve URLs with the creation of dynamically updating URL. We fixed the way Django handles URLs.
 2. We can not match student's skills to project's requirements, as it will become text processing problem. So, we had to modify faculty and student forms.
-3. We added some fields missing from student's form which are needed to match selection criteria. 
+3. We added some fields missing from student's form which were required to match selection criteria.   
+4. Filtering and viewing the projects by the Department Name was working perfectly. When filtering by Faculty Name was also added, it was creating errors with dynamic </div> displays when both the filters were selected simultaneously. This was resolved.
