@@ -59,7 +59,7 @@ Tasks Finished
 * Number of iteration = (146-29)/29 = 4.03 ~ 5 (approx)
 * Story points left = 117
 
-###Iteration 4
+###Iteration 5
 
 * Initial velocity: 29 (not considering iteration 1)
 * Initial number of iterations: 5
