@@ -68,3 +68,19 @@
 2. We can not match student's skills to project's requirements, as it will become text processing problem. So, we had to modify faculty and student forms.
 3. We added some fields missing from student's form which were required to match selection criteria.   
 4. Filtering and viewing the projects by the Department Name was working perfectly. When filtering by Faculty Name was also added, it was creating errors with dynamic display of ``` <div>``` when both the filters were selected simultaneously. This was resolved.
+
+##Iteration 5
+
+####What did you accomplish
+1. Students are getting matched automatically to projects.
+2. Faculty can override student selection.
+
+####What new features does the prototype have.
+1. The project requirements are loaded dynamically in the form.
+2. Students can be matched based on their project preference, GPA, year in school and other criteria.
+3. Students can get priorities based on ethnicity/race etc. \
+4. Faculty can override students which have applied for the project and are not already selected for any other project manually.
+
+####What bugs did you fix.
+1. We needed to modify databases for handling the manual selection of the students.
+2. We needed AJAX calls to to make requests to the server without reloading the page.
