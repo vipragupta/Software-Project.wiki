@@ -71,6 +71,6 @@ Tasks Finished
 4. As a professor, I should be able to decide if I want a particular student. Points: 8
 
 <hr/>
-*Actual Velocity, number of story points we completed in this iteration: 47
+* Actual Velocity, number of story points we completed in this iteration: 47
 * Number of iteration = (117-47)/47 = 1.7 ~ 2 (approx)
 * Story points left = 70
